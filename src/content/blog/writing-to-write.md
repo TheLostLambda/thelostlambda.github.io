@@ -2,7 +2,7 @@
 title: 'Writing to Write'
 description: "The End of a Thesis, the Beginning of a Blog"
 pubDate: 'Sep 13 2026'
-heroImage: '../../assets/Sísifo (Cropped).jpg'
+heroImage: '../../assets/images/Sísifo (Cropped).jpg'
 ---
 
 It's not unfair to say that this last year has broken me.
@@ -618,4 +618,4 @@ I'd like to keep that going.
 
 So long, and thanks for all the fish.
 
-![Sísifo](../../assets/Sísifo.jpg)
+![Sísifo](../../assets/images/Sísifo.jpg)
