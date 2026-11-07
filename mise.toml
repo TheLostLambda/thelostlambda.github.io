@@ -1,8 +1,8 @@
 [tools]
-deno = "2.9.6"
+bun = "latest"
 
 [tasks.install]
-run = "deno install"
+run = "bun install"
 
 [tasks.dev]
-run = "deno run dev"
+run = "bun run dev"
