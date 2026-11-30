@@ -2,6 +2,7 @@
 title: 'Writing to Write'
 description: "The End of a Thesis, the Beginning of a Blog"
 pubDate: 'Sep 13 2026'
+updatedDate: 'Oct 28 2026'
 heroImage: '../../assets/images/Sísifo (Cropped).jpg'
 ---
 

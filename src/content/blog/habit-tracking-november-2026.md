@@ -2,6 +2,7 @@
 title: 'Habit Tracking (November 2026)'
 description: 'Rebuilding.'
 pubDate: 'Nov 7 2026'
+updatedDate: 'Nov 30 2026'
 heroImage: '../../assets/images/Habit Tracker (November 2026).jpg'
 ---
 
