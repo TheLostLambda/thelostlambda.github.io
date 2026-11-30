@@ -138,7 +138,41 @@ My plan, then, is to officially continue this goal for another week to see if it
 - I've also added a time-tracking category for "Distractions" to my phone, so I can use that to make sure I'm under my half-an-hour maximum for each day
 
 ##### Reflection
-- _<What worked well and what didn't? Which questions did you answer? Where do you go from here?>_
+- Overall, this went really well — I achieved every one of my goals every day
+	- I didn't watch any YouTube throughout the week, and only briefly opened a game about quantum computing on the 24th; I deemed that educational enough to not really count as wasted time
+	- This was honestly a lot easier than I thought, but that could be because I was preoccupied by family and holidaying? We'll see, I suppose
+1) Does this feel reasonable and sustainable? Is the weekend enough time to "unwind" and "reset"?
+	- It seems fine — this has all been much easier than expected
+	- Two days a week seems like plenty of time to unwind and reset — this past week, I could have gotten away with even less, but I don't think every week will be this gentle...
+	- I certainly don't think I'd want to spend _more than_ two days a week playing video games and rotting away
+2) Does this actually result in me spending more time on "productive" and "worthwhile" things?
+	- I think so? There is definitely additional time that's gone into podcast listening, but that's nothing compared to the amount of time I used to spend on YouTube...
+	- Additionally, the podcasts I listen to tend to be, on average, far more "educational" than the YouTube videos I watch
+	- Last night, I got several hours of "flexible work" done that I wouldn't have gotten done if I'd chosen to play video games, and over Thanksgiving I filled much of my spare time with Lean 4 and mathematics learning, something that felt very worthwhile
+	- Answering this question definitively would probably require more than a week of data, but I'm optimistic that this is helping a lot
 
-I'll come back to this entry on the 30th to wrap up Week Four's reflection and will include a scan of my completed habit-tracker.
-After that, I'll start work on December's habit tracker in a new habit-tracking entry.
+In conclusion, I'm ready to move onto my next weekly goal.
+
+#### Wrapping Up
+
+This month was far from perfect, but was still, I think, the best I've had in years.
+I think that's particularly true when it comes to keeping a consistent sleep schedule — I've been up at 07:30 more times this month than any other month this year, and that's without negatively impacting my average sleep duration.
+Another good measure is my journaling frequency — I've journaled more over these last three-ish weeks than I have over the previous 5 months combined.
+About 28% of my journaling this year came from these last three weeks.
+Generally speaking, it feels a bit like I'm starting to develop a routine — I don't know if I've ever really had one of those before (in my adult life, at least).
+
+What needs more work?
+Well, one obvious candidate is my book-reading habit.
+Though I was supposed to read an hour a day, I actually read less than four hours this entire month.
+I think that, because it's currently positioned right after lunch, my reading time is often derailed by my brother or other things that come up at home.
+By the time I'm eventually back on track, I'm typically scrambling to clock in some of my "flexible time" before the day ends — my reading hour tends to get lost somewhere in the middle.
+This should improve next month: it will be a focus of my first weekly goal, and will sit alongside a couple of other short, mandatory tasks that can be chained together.
+
+Separately, I need to work on getting to bed a bit earlier...
+I've rarely been missing my 23:00 deadline for being in bed, but I've rarely been getting there before 22:20 (my ideal bedtime) either.
+I'll try to turn this around by dragging my feet a bit less in the evenings, but if it doesn't get better over this next week, then I should consider tweaking my evening schedule and/or moving up my bedtime.
+
+##### Completed Habit Tracker
+
+![Scan of Completed Habit Tracker](<../../assets/images/Scanned Habit Tracker (November 2026).jpg>)
+See you in the December entry!
