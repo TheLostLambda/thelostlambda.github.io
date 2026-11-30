@@ -31,7 +31,7 @@ On November 30th, I'll upload a picture of my completed habit tracker here.
 In the meantime, I'll update this entry with my progress towards a set of smaller, weekly goals.
 Throughout this first week, I'll try to nail down the bookends: my morning and evening routines. 
 
-#### Week Two & Three — Simple Daily Bookends
+#### Weeks Two & Three — Simple Daily Bookends
 
 ##### Aims
 - Establish a healthy sleep schedule
