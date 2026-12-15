@@ -2,7 +2,7 @@
 title: 'Habit Tracking (December 2026)'
 description: 'B'
 pubDate: 'Dec 5 2026'
-#updatedDate: ''
+updatedDate: 'Dec 14 2026'
 heroImage: '../../assets/images/Habit Tracker (December 2026).jpg'
 ---
 
@@ -77,8 +77,37 @@ Over these first two weeks, I'll try to nail down my study habits: working throu
 - Fulfilling my goals translates to fully completing each of my study habits over five of the next seven days
 
 ##### Reflection
-- _<What worked well and what didn't? Which questions did you answer? Where do you go from here?>_
+- I just about managed success here — I fully completed my study habits every day from the 8th through the 12th
+  - Overall, I've _highly_ enjoyed making these study sessions a regular part of my schedule
+  - I made more progress on statistics, Mandarin, and stenography in five days than I had in months
+  - With that being said, I did end up rather stressed out by this week. I don't _think_ that was directly related to these study habits, but it did mean that I needed to take the 13th completely off
+1) Do I still have enough time in my day to get work done? Has cutting my "Focused Work" time in half led to issues?
+   - This is the first place where I ran into issues — I _did_ have trouble getting work done this week (compared to those prior)
+   - I think there were two issues: 1) my study habits just took up a lot of time, and 2) they occupied my highest energy and motivation window of the day (the morning)
+   - Though I've been enjoying the two hours of Bayesian statistics every day, I think that I should cut that down to one hour, returning the second hour to my "Focused Work"
+   - Additionally, I think it's safe to say that I find this study _more_ enjoyable than my average work nowadays (job hunting and applications), so I can safely move it farther back into my day
+   - I think that starting my day with three hours of "Focused Work", then moving into one hour of statistics study should help to solve this "too little work" problem
+2) Is it wise to have my study habits split? With statistics in the morning and the rest in the afternoon? Should I group everything together?
+   - After playing around with this throughout the week, I do think I prefer grouping all of these study habits together
+   - Additionally, I can reorder my Reading, Mandarin, and Stenography, to be: Mandarin, Reading, Stenography. Both the Mandarin and Reading I can do away from my desk (which is nice, after sitting there for all of my statistics study), then Stenography can bring me back to my computer for my "Flexible Work" time. Mandarin is my most enjoyable short study-habit, so I've put it right after statistics to reduce the risk of me procrastinating the rest of my habits after getting up from my computer
+   - Fortunately, moving my "Focused Work" time to be first thing in the morning means that my statistics study can come right before my other study habits
+   - I can spend three hours at the library in the mornings doing my "Focused Work", then can come home, have lunch, and launch into my Statistics-Mandarin-Reading-Stenography sequence
+3) Should I be reading for more than half an hour a day? What about my other study habits? Is half an hour long enough for them?
+   - I definitely should be reading for more than half of an hour a day, but I am reading as part of my other study habits (statistics especially), so half an hour is an acceptable minimum for now
+   - I'm sure my other "short" habits — Mandarin and Stenography — could benefit from more than half an hour as well, but 30 minutes is already very useful
+   - I'll keep everything at a half-an-hour minimum for now
+4) Is habit-chaining enough of a trigger for these habits, or will I have to do something more?
+   - I think it's alright, though the pressure of meeting this weekly goal was definitely necessary
+   - With these habits now being both an hour shorter and grouped together first thing in the afternoon, I think I'll be alright
 
-Well, that's enough for now.
-I've been trying to meet that study goal over this past week, but haven't consistently managed it.
-I'll carry it over into this second week and will be back here with an update on the 13th!
+Overall, I think I did well enough to move on with my new, tweaked habit and work schedule, but the rest of this year is looking pretty chaotic.
+My viva is this Thursday, and there isn't much that I've done to prepare for it yet; consequently, these next few days will be packed with revision for that.
+Immediately afterwards, I'm off to visit family for a couple of days, then it's Christmas week (which is likely to be full of present-hunting).
+I probably won't have anything resembling a "normal" week until after New Year's.
+
+Until then, I'll just focus on the bare minimum — keeping my sleep schedule / bookends intact — and following my habit tracker the best I can.
+Work-wise, I'd like to finish and submit all of my thesis corrections before the end of the year.
+I think future Brooks would appreciate a PhD-free 2027.
+
+As previously promised, I'll be back here on the 28th to upload my finished habit tracker — but I don't think I'll be back before then.
+See you on the other side!
